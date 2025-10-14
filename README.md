@@ -1,4 +1,4 @@
-# DynamicImageCompression
+# Dynamic Image Compression
 
 This notebook demonstrates an image compression technique using Singular Value Decomposition (SVD). The core idea is to decompose an image into its constituent singular values and then reconstruct a compressed version using only the most significant singular values.
 
